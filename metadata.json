@@ -1,0 +1,6 @@
+{
+  "name": "Aura Reader",
+  "description": "Alat asesmen dan analisis energi, emosi, dan aura profesional oleh Yayasan Nur Qolbu Bunda Yayula untuk praktisi dan klien.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
